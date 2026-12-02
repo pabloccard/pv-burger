@@ -2,6 +2,7 @@
 
 import BgCards from './BgCards'
 import { useBurgerContext } from './BurgerContext'
+import SectionBadge from './SectionBadge'
 
 export default function NovaOfertaSection() {
   const { content: fullContent } = useBurgerContext()
@@ -34,12 +35,7 @@ export default function NovaOfertaSection() {
 
       <div className="v2-nova-oferta-content">
         <div className="v2-section-title-block">
-          <div className="v2-badge">
-            <span className="v2-badge-icon v2-badge-icon--green">
-              <img src="/images/shared/icon-rocket.png" alt="" />
-            </span>
-            <span className="v2-badge-text">{content.badge}</span>
-          </div>
+          <SectionBadge text={content.badge} />
           <h2 className="v2-section-title">
             {content.titleBefore} <br />
             {content.titleMid} <br />

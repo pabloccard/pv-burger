@@ -1,6 +1,7 @@
 'use client'
 
 import { useBurgerContext } from './BurgerContext'
+import SectionBadge from './SectionBadge'
 
 export default function FacilEdicaoSection() {
   const { content: fullContent, facilEdicaoScreenshot } = useBurgerContext()
@@ -10,12 +11,7 @@ export default function FacilEdicaoSection() {
     <section className="v2-facil-edicao">
       <div className="v2-facil-edicao-content">
         <div className="v2-section-title-block">
-          <div className="v2-badge">
-            <span className="v2-badge-icon v2-badge-icon--green">
-              <img src="/images/shared/icon-rocket.png" alt="" />
-            </span>
-            <span className="v2-badge-text">{content.badge}</span>
-          </div>
+          <SectionBadge text={content.badge} />
           <h2 className="v2-section-title">
             {content.titleBefore} <br />
             <span className="v2-highlight">

@@ -1,6 +1,7 @@
 'use client'
 
 import { useBurgerContext } from './BurgerContext'
+import SectionBadge from './SectionBadge'
 
 export default function AutoralSection() {
   const { content: fullContent, autoralBg } = useBurgerContext()
@@ -16,12 +17,7 @@ export default function AutoralSection() {
 
       <div className="v2-autoral-content">
         <div className="v2-section-title-block">
-          <div className="v2-badge">
-            <span className="v2-badge-icon v2-badge-icon--blue">
-              <img src="/images/shared/icon-rocket.png" alt="" />
-            </span>
-            <span className="v2-badge-text">{content.badge}</span>
-          </div>
+          <SectionBadge text={content.badge} />
           <h2 className="v2-section-title">
             {content.titleBefore} <br />
             {content.titleBy} <br />

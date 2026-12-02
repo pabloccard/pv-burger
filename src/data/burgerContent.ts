@@ -6,15 +6,15 @@ export type SectionBgName =
   | 'faq'
 
 export const SECTION_COVER_IDS: Record<SectionBgName, number[]> = {
-  hero: [2, 1, 3, 4, 5, 6],
-  edite: [9, 20, 17, 10, 21, 22],
-  ofertas: [19, 1, 16, 4, 9, 3],
-  suporte: [2, 23, 8, 10, 21, 1],
-  faq: [3, 6, 14, 17, 20, 22],
+  hero: [27, 20, 37, 5, 4, 23],
+  edite: [9, 1, 17, 10, 21, 22],
+  ofertas: [17, 37, 38, 4, 40, 3],
+  suporte: [2, 16, 8, 10, 21, 1],
+  faq: [24, 25, 29, 28, 26, 27],
 }
 
 export const BURGER_CONFIG = {
-  artesCount: 24,
+  artesCount: 40,
   ptFeedbackCount: 6,
   esFeedbackCount: 5,
   ogImages: {
@@ -144,13 +144,13 @@ export const BURGER_I18N: Record<'pt' | 'es', BurgerContent> = {
       desc: 'Quem já usa nossos pacotes no dia a dia sabe que na prática não tem segredo nem perda de tempo: você recebe o acesso na hora, coloca os dados da sua hamburgueria em poucos cliques e já bota as artes para rodar.',
     },
     oferta: {
-      badge: 'Oferta especial',
+      badge: 'Oferta de Natal',
       titleBefore: 'Garanta o pack',
       titleMid: 'com desconto',
-      highlight: 'por tempo limitado',
+      highlight: 'de Natal',
       benefits: [
-        '24 artes prontas para editar',
-        '24 legendas prontas inclusas',
+        '40 artes prontas para editar',
+        '40 legendas prontas inclusas',
         'Use no Canva ou Photoshop',
         'Suporte direto no WhatsApp',
         'Acesso imediato e vitalício',
@@ -253,13 +253,13 @@ export const BURGER_I18N: Record<'pt' | 'es', BurgerContent> = {
       desc: 'Quienes ya utilizan nuestros packs en su día a día saben que no hay complicaciones ni pérdida de tiempo: recibes acceso inmediato, colocas los datos de tu negocio en pocos clics y ya tienes todo listo para publicar.',
     },
     oferta: {
-      badge: 'Oferta especial',
+      badge: 'Oferta de Navidad',
       titleBefore: 'Llévate el pack',
       titleMid: 'con descuento',
-      highlight: 'por tiempo limitado',
+      highlight: 'de Navidad',
       benefits: [
-        '24 plantillas listas para editar',
-        '24 textos listos para publicar',
+        '40 plantillas listas para editar',
+        '40 textos listos para publicar',
         'Compatible con Canva y Photoshop',
         'Soporte directo por WhatsApp',
         'Acceso inmediato y de por vida',

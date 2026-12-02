@@ -77,7 +77,7 @@ export default function BurgerSalesPage({ lang = 'pt' }: { lang?: 'pt' | 'es' })
           <SuporteSection />
 
           {/* FAIXA: FEEDBACKS */}
-          <FaixaSection text={content.faixaFeedbacks} />
+          <FaixaSection text={content.faixaFeedbacks} variant="light" />
 
           {/* 5. FEEDBACKS */}
           <FeedbacksSection />

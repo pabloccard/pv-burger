@@ -30,13 +30,13 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="pt-BR">
-      <body>
-        <Script id="sentinel-tracker" strategy="afterInteractive">
+    <html lang="pt-BR" suppressHydrationWarning>
+      <body suppressHydrationWarning>
+        <Script id="trk-tracker" strategy="afterInteractive">
           {`
 (function(s,e,n,t,i){s[n]=s[n]||function(){(s[n].q=s[n].q||[]).push(arguments)};
 var js=e.createElement('script');js.async=1;js.src=t+'?tid='+i;
-e.head.appendChild(js)})(window,document,'sentinel','https://track.pablocastilho.com/api/t/tracker.js','ece68b0f-29f4-4c1f-a11e-14c69436679c');
+e.head.appendChild(js)})(window,document,'trk','https://track.burgerpack.site/api/t/tracker.js','8aee261d-ff13-413a-9e76-ab30d621ca55');
           `}
         </Script>
         {children}

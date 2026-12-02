@@ -3,6 +3,7 @@
 import { useRef, useEffect } from 'react'
 import BgCards from './BgCards'
 import { useBurgerContext } from './BurgerContext'
+import SectionBadge from './SectionBadge'
 
 export default function HeroSection() {
   const trackRef = useRef<HTMLDivElement>(null)
@@ -116,12 +117,7 @@ export default function HeroSection() {
 
       <div className="v2-hero-content">
         <div className="v2-section-title-block v2-hero-enter v2-hero-enter-1">
-          <div className="v2-badge">
-            <span className="v2-badge-icon v2-badge-icon--blue">
-              <img src="/images/shared/icon-rocket.png" alt="" />
-            </span>
-            <span className="v2-badge-text">{content.badge}</span>
-          </div>
+          <SectionBadge text={content.badge} />
 
           <h1 className={`v2-hero-title ${lang === 'es' ? 'v2-hero-title--es' : ''}`}>
             {content.titleBefore} <br />
